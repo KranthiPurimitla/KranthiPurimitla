@@ -1,4 +1,4 @@
-<h1 align="center">Kranthi Kumar Purimitla.</h1>
+<h1 align="center">Kranthi Purimitla.</h1>
 
 <h3 align="center">Observability Engineer &nbsp;|&nbsp; Dynatrace Platform & Extension Engineering</h3>
 
